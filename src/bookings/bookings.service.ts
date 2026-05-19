@@ -78,6 +78,7 @@ export class BookingsService {
           id: true,
           name: true,
           email: true,
+          role: true,
         },
       },
       service: true,
